@@ -1,0 +1,17 @@
+
+{
+  "pack": {
+    "min_format": [69, 0],
+    "max_format": [97, 1],
+    "description": [
+      {
+        "text": "• 1.0.0 ",
+        "color": "gold"
+      },
+      {
+        "text": "by _Niko_",
+        "color": "white"
+      }
+    ]
+  }
+}
