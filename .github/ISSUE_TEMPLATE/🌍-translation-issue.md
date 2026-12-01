@@ -10,11 +10,10 @@ type: Bug
 
 ---
 
-( Copy and paste the text below into the issue description and fill in the answers (to be written below the question) )
 1. In which language did you encounter a problem? ( example: en_us )
 
 
-2. Which line of the .json file (bbe-translations/assets/betterblockentities/lang) contains this error?
+2. Which line of the .json file (assets/betterblockentities/lang) contains this error?
 
 
 3. How would you correct this word?
