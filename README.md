@@ -25,6 +25,9 @@ The project focuses on accurate, consistent translations while preserving the or
 
 Download BBE Translations from [Modrinth](https://modrinth.com) or [CurseForge](https://curseforge.com), then install it as a resource pack.
 
+> [!WARNING]
+> The pack is still under review on Modrinth. The wait time varies; you can check it yourself at this link: https://support.modrinth.com/en/articles/8793355-project-review-times
+
 ### Minecraft Launcher
 
 1. Download the resource pack.
