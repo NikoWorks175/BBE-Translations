@@ -18,6 +18,7 @@ The project focuses on accurate, consistent translations while preserving the or
 | French | `fr_fr` |
 | Italian | `it_it` |
 | Spanish (Spain) | `es_es` |
+| Spanish (Argentina) | `es_ar` |
 | Chinese (Simplified) | `zh_cn` |
 | Chinese (Traditional) | `zh_tw` |
 
